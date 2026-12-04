@@ -1,0 +1,3 @@
+input: [CLS] deep learning models learn [MASK] from data . [SEP]
+original token: patterns
+top-5 predictions: patterns, learn, over, before, gather

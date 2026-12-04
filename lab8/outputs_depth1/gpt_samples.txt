@@ -1,0 +1,5 @@
+prompt: deep learning
+output: deep learning models learn patterns from data.
+
+prompt: the transformer
+output: the transformer processes many tokens in parallel.

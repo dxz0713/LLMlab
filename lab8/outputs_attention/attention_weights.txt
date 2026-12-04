@@ -1,0 +1,8 @@
+attention visibility demo (same layer, same input, eval mode, dropout off)
+bidirectional weights, head 0, rounded to 3 decimals:
+[[0.299, 0.215, 0.298, 0.188], [0.276, 0.218, 0.278, 0.227], [0.241, 0.267, 0.261, 0.231], [0.248, 0.243, 0.264, 0.244]]
+causal weights, head 0, rounded to 3 decimals:
+[[1.0, 0.0, 0.0, 0.0], [0.559, 0.441, 0.0, 0.0], [0.314, 0.348, 0.339, 0.0], [0.248, 0.243, 0.264, 0.244]]
+upper-triangular mass: bidirectional=3.0405, causal=0.0000
+max |output_bidirectional - output_causal|=0.5330
+reading rule: bidirectional row i sees all 4 positions; causal row i sees only 0..i
