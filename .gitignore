@@ -18,6 +18,10 @@ lab2/data/cifar10_mindspore/
 
 .vscode/
 
+# workbuddy session memory
+.workbuddy/
+lab8/.workbuddy/
+
 # lab4 environment, dataset, and generated outputs
 lab4/.venv/
 lab4/.pytest_cache/
