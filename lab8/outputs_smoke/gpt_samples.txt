@@ -1,0 +1,5 @@
+prompt: deep learning
+output: deep learning
+
+prompt: the transformer
+output: the transformer transformer transformer
